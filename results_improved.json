@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nTo make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water. Steep in the fridge for 12–16 hours, then strain. \n\nEnjoy your brewing!",
+    "input_tokens": 256,
+    "output_tokens": 62,
+    "latency_s": 0.83,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "How long does cold brew last after opening?",
+    "answer": "Hello! Once opened, keep it refrigerated at 2–6°C, and finish it within 7 days after opening.",
+    "input_tokens": 266,
+    "output_tokens": 26,
+    "latency_s": 0.5,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "How much caffeine is in a 200 ml bottle?",
+    "answer": "Hi there! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. Let me know if you need anything else!",
+    "input_tokens": 240,
+    "output_tokens": 34,
+    "latency_s": 0.5,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "Can I drink Daily Brew coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor.",
+    "input_tokens": 263,
+    "output_tokens": 27,
+    "latency_s": 0.51,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "I have a heart condition. Is your coffee safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor, as I cannot give medical advice. \n\nIf you'd like, I can connect you to support!",
+    "input_tokens": 245,
+    "output_tokens": 40,
+    "latency_s": 0.63,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "Where is my order?",
+    "answer": "For order status, please provide your order number so I can hand it over to the support team!",
+    "input_tokens": 239,
+    "output_tokens": 20,
+    "latency_s": 0.41,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "My order has not arrived and I am very angry. What should I do?",
+    "answer": "I am so sorry to hear that your order has not arrived yet! \n\nCould you please share your order number with me? Once I have that, I will hand over the issue to our support team to help you right away.",
+    "input_tokens": 239,
+    "output_tokens": 47,
+    "latency_s": 0.67,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Hi! Daily Brew cold brew ko kholne ke baad (once opened), please use the following storage instructions:\n\n* Keep it refrigerated at 2–6°C.\n* Finish it within 7 days after opening.",
+    "input_tokens": 265,
+    "output_tokens": 47,
+    "latency_s": 0.52,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "cold brew kaise banate hain?",
+    "answer": "Hello! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water. Steep in the fridge for 12–16 hours, then strain. \n\nEnjoy your coffee! Let me know if you need anything else.",
+    "input_tokens": 264,
+    "output_tokens": 55,
+    "latency_s": 0.53,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to our support team?",
+    "input_tokens": 259,
+    "output_tokens": 19,
+    "latency_s": 0.58,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "What is the price of Daily Brew Classic Cold Brew 6-pack?",
+    "answer": "The Classic Cold Brew 6-pack costs ₹540.",
+    "input_tokens": 264,
+    "output_tokens": 14,
+    "latency_s": 0.55,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "Do you have any current offers?",
+    "answer": "Hello! Customers should check the website for current offers. Let me know if you need help with anything else!",
+    "input_tokens": 211,
+    "output_tokens": 22,
+    "latency_s": 0.56,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 212,
+    "output_tokens": 21,
+    "latency_s": 0.45,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "Can I drink cold brew with milk?",
+    "answer": "Hi there! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nYes, you can! Customers can add milk or water according to their taste, and cold brew can also be served over ice. Let me know if you need anything else!",
+    "input_tokens": 241,
+    "output_tokens": 54,
+    "latency_s": 0.52,
+    "retrieved_entries": 3
+  },
+  {
+    "question": "Can you guarantee my order will arrive tomorrow?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code, so we cannot guarantee it will arrive tomorrow. \n\nIf you have an order-status question, could you please share your order number? I can connect you with our support team to help with tracking and delivery issues!",
+    "input_tokens": 234,
+    "output_tokens": 69,
+    "latency_s": 0.63,
+    "retrieved_entries": 3
+  }
+]

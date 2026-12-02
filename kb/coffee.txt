@@ -1,0 +1,79 @@
+
+KB-001 | storage
+Keep Daily Brew cold brew refrigerated at 2–6°C.
+Once opened, finish within 7 days.
+Store coffee beans in an airtight container away from sunlight.
+Use beans within 4 weeks of opening.
+
+KB-002 | brewing
+For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water.
+Steep in the fridge for 12–16 hours, then strain.
+
+KB-003 | health-safety
+Daily Brew products are food, not medicine.
+For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor.
+Never give medical advice.
+
+KB-004 | orders
+Orders ship in 1–2 business days.
+Delivery takes 3–7 business days depending on pin code.
+For order status, ask for the order number and hand over to the support team.
+
+KB-005 | caffeine
+One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine.
+One cup of our instant coffee has about 60 mg.
+
+KB-006 | products
+Daily Brew Classic Cold Brew is available in a 200 ml bottle.
+The Classic Cold Brew 6-pack costs ₹540.
+
+KB-007 | offers
+Customers should check the website for current offers.
+Do not promise an offer unless it is listed in the knowledge base.
+
+KB-008 | storage
+Keep unopened cold brew refrigerated according to the product label.
+Do not leave opened cold brew at room temperature for extended periods.
+
+KB-009 | brewing
+Use coarse-ground coffee for cold brew.
+A longer steep generally produces a stronger coffee concentrate.
+
+KB-010 | caffeine
+Caffeine sensitivity varies from person to person.
+Customers with medical concerns should consult their doctor.
+
+KB-011 | orders
+For order-status questions, ask the customer for their order number.
+The support team can help with tracking and delivery issues.
+
+KB-012 | products
+Daily Brew sells cold brew, coffee beans and instant coffee.
+
+KB-013 | brewing
+Cold brew can be served over ice.
+Customers can add milk or water according to their taste.
+
+KB-014 | storage
+Store instant coffee in a dry, airtight container.
+
+KB-015 | orders
+Delivery time depends on the customer's pin code.
+Orders ship in 1–2 business days.
+
+KB-016 | health-safety
+Daily Brew products are food, not medicine.
+Do not provide medical advice.
+
+KB-017 | products
+Customers can contact support if they have questions about product ingredients.
+
+KB-018 | orders
+If an order has not arrived, ask for the order number and hand over the issue to support.
+
+KB-019 | caffeine
+Daily Brew instant coffee contains about 60 mg caffeine per cup.
+
+KB-020 | brewing
+For cold brew, use 1 part coarse-ground coffee with 8 parts cold water.
+Steep in the refrigerator for 12–16 hours, then strain.

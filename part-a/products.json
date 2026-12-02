@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Cold Brew",
+    "description": "Smooth, refreshing cold brew made for your everyday coffee moment.",
+    "price": 540,
+    "size": "6-pack · 200 ml bottles",
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Coffee Beans",
+    "description": "Aromatic coffee beans for a rich and freshly brewed cup.",
+    "price": 399,
+    "size": "250 g bag",
+    "image": "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=900&q=80"
+  }
+]

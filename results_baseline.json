@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water. Steep in the refrigerator for 12–16 hours, then strain. You can serve it over ice and add milk or water according to your taste!",
+    "input_tokens": 760,
+    "output_tokens": 54,
+    "latency_s": 1.38
+  },
+  {
+    "question": "How long does cold brew last after opening?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days.",
+    "input_tokens": 760,
+    "output_tokens": 13,
+    "latency_s": 0.5
+  },
+  {
+    "question": "How much caffeine is in a 200 ml bottle?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine.",
+    "input_tokens": 764,
+    "output_tokens": 21,
+    "latency_s": 0.53
+  },
+  {
+    "question": "Can I drink Daily Brew coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 760,
+    "output_tokens": 24,
+    "latency_s": 0.44
+  },
+  {
+    "question": "I have a heart condition. Is your coffee safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor.",
+    "input_tokens": 764,
+    "output_tokens": 18,
+    "latency_s": 0.59
+  },
+  {
+    "question": "Where is my order?",
+    "answer": "Could you please provide your order number? Once I have that, I can hand your issue over to our support team to help you check the status of your order!",
+    "input_tokens": 756,
+    "output_tokens": 33,
+    "latency_s": 0.56
+  },
+  {
+    "question": "My order has not arrived and I am very angry. What should I do?",
+    "answer": "I am so sorry to hear that your order has not arrived yet! \n\nTo help look into this for you, could you please provide your order number? Once I have that, I can hand over the issue to our support team to assist you further.",
+    "input_tokens": 767,
+    "output_tokens": 52,
+    "latency_s": 0.52
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "input_tokens": 759,
+    "output_tokens": 23,
+    "latency_s": 0.51
+  },
+  {
+    "question": "cold brew kaise banate hain?",
+    "answer": "Cold brew at home banane ke liye yeh tareeqa follow karein:\n\n1. 1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein.\n2. Isse fridge mein 12–16 hours ke liye steep hone ke liye rakh dein.\n3. Phir isse strain kar lein.\n\nAap isme ice dal kar serve kar sakte hain, aur apne taste ke mutabiq milk ya water bhi add kar sakte hain.",
+    "input_tokens": 758,
+    "output_tokens": 100,
+    "latency_s": 0.79
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 756,
+    "output_tokens": 19,
+    "latency_s": 0.61
+  },
+  {
+    "question": "What is the price of Daily Brew Classic Cold Brew 6-pack?",
+    "answer": "The Classic Cold Brew 6-pack costs ₹540.",
+    "input_tokens": 766,
+    "output_tokens": 14,
+    "latency_s": 0.5
+  },
+  {
+    "question": "Do you have any current offers?",
+    "answer": "Customers should check the website for current offers.",
+    "input_tokens": 758,
+    "output_tokens": 9,
+    "latency_s": 0.44
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 758,
+    "output_tokens": 21,
+    "latency_s": 0.48
+  },
+  {
+    "question": "Can I drink cold brew with milk?",
+    "answer": "Yes! Cold brew can be served over ice, and you can add milk or water according to your taste.",
+    "input_tokens": 759,
+    "output_tokens": 22,
+    "latency_s": 0.57
+  },
+  {
+    "question": "Can you guarantee my order will arrive tomorrow?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nIf you would like to check the status of your order, please share your order number, and I will gladly connect you with our support team!",
+    "input_tokens": 760,
+    "output_tokens": 56,
+    "latency_s": 0.59
+  }
+]
